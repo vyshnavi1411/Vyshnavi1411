@@ -67,7 +67,7 @@ I enjoy building **cloud-native applications**, automating infrastructure, and l
 ## 🎓 Education
 **Bachelor of Technology – Computer Science & Engineering**  
 Lovely Professional University, Punjab  
-📊 CGPA: **8.41** (2023 – Present)
+📊 CGPA: **8.37** (2023 – Present)
 
 ---
 
